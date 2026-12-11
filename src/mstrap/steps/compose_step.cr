@@ -5,7 +5,7 @@ module MStrap
     # all mstrap-managed Docker services.
     #
     # NOTE: Due to limitations with how step arguments work, any arguments
-    # intended for `docker compose` must be seperated by `--` so as to not get
+    # intended for `docker compose` must be separated by `--` so as to not get
     # interpretted by the `mstrap` CLI options parser. For example, using
     # `mstrap compose -- --version` to print the docker compose version.
     class ComposeStep < Step
